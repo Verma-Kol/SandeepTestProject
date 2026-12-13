@@ -1,0 +1,2 @@
+# Nuget package upgrade prompt
+Analyze the open .NET solution without making any changes. Ask for package name, current version, and target version. Check affected projects, compatibility, dependencies, and breaking changes. Show the plan and wait for my approval . After approval, upgrade only necessary files,show before and after changes, run restore/build/test, and report results, and offer rollback instructions. Ask whether to upgrade another package, scan outdated packages, review synchronization issues, or finish.
